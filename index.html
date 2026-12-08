@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Catatan Sel Volta dan Sel Elektrolisis</title>
+<style>
+  :root{color-scheme:light;--bg:#eef4f6;--panel:#fff;--teks:#142a33;--garis:#b9ced6;--volta:#a8541c;--elek:#1d5fa8;--benar:#1c7a46;--salah:#b3261e}
+  @media (prefers-color-scheme:dark){:root{color-scheme:dark;--bg:#0f1c22;--panel:#172a33;--teks:#e4f0f4;--garis:#35525e;--volta:#f0a05e;--elek:#7db8f5;--benar:#6fd39a;--salah:#ff8a80}}
+  body{margin:0;background:var(--bg);color:var(--teks);font:16px/1.6 "Trebuchet MS",Verdana,sans-serif}
+  main{max-width:760px;margin:auto;padding:20px}
+  h1{font-size:1.8rem;line-height:1.25}
+  section{background:var(--panel);border:1px solid var(--garis);border-radius:10px;padding:18px;margin-bottom:20px}
+  .volta h2{color:var(--volta)} .elek h2{color:var(--elek)}
+  svg{width:100%;height:auto;fill:none;stroke:currentColor;stroke-width:2}
+  svg text{fill:currentColor;stroke:none;font-size:14px;text-anchor:middle}
+  .tabel{overflow-x:auto}
+  table{border-collapse:collapse;width:100%}
+  th,td{border:1px solid var(--garis);padding:8px;text-align:left}
+  fieldset{border:1px solid var(--garis);border-radius:8px;margin:0 0 14px}
+  label{display:block;padding:4px 0;cursor:pointer}
+  button{font:inherit;padding:10px 18px;border-radius:8px;border:2px solid var(--elek);background:transparent;color:var(--teks);cursor:pointer;margin-right:8px}
+  .ket{font-weight:bold;margin:6px 0}
+  .benar{color:var(--benar)} .salah{color:var(--salah)}
+</style>
+</head>
+<body>
+<main>
+<h1>Sel Volta dan Sel Elektrolisis</h1>
+<p>Keduanya adalah sel elektrokimia yang melibatkan reaksi redoks. Ingat: <b>KRAO</b> (Katode Reduksi, Anode Oksidasi) berlaku untuk keduanya.</p>
+
+<section class="volta">
+<h2>1. Sel Volta (Galvani)</h2>
+<p>Mengubah <b>energi kimia menjadi energi listrik</b> melalui reaksi spontan (E°sel positif). Anode bermuatan negatif (−) dan katode positif (+). Contoh: baterai dan aki saat dipakai.</p>
+
+<svg viewBox="0 0 400 260" role="img" aria-label="Diagram sel volta Zn dan Cu">
+  <path d="M40 110V235H160V110M240 110V235H360V110"/>
+  <path d="M42 140H158M242 140H358" stroke-dasharray="6 4"/>
+  <rect x="65" y="80" width="22" height="130" fill="#8c9aa3"/>
+  <rect x="313" y="80" width="22" height="130" fill="#c8743a"/>
+  <path d="M76 80V35H175M225 35H324V80"/>
+  <circle cx="200" cy="35" r="25"/><text x="200" y="40">V</text>
+  <path d="M130 175V115H270V175" stroke-width="14" opacity=".35"/>
+  <text x="200" y="102">Jembatan garam</text>
+  <text x="125" y="25">e⁻ →</text>
+  <text x="50" y="70">Zn (−)</text><text x="354" y="70">Cu (+)</text>
+  <text x="105" y="228">ZnSO₄</text><text x="295" y="228">CuSO₄</text>
+  <text x="100" y="254">Anode: oksidasi</text><text x="300" y="254">Katode: reduksi</text>
+</svg>
+
+<p>Anode: Zn → Zn²⁺ + 2e⁻<br>
+Katode: Cu²⁺ + 2e⁻ → Cu<br>
+Total: Zn + Cu²⁺ → Zn²⁺ + Cu<br>
+Notasi sel: Zn | Zn²⁺ || Cu²⁺ | Cu<br>
+E°sel = E°katode − E°anode = (+0,34) − (−0,76) = <b>+1,10 V</b></p>
+</section>
+
+<section class="elek">
+<h2>2. Sel Elektrolisis</h2>
+<p>Mengubah <b>energi listrik menjadi energi kimia</b>. Reaksinya tidak spontan sehingga butuh sumber arus searah. Anode bermuatan positif (+) dan katode negatif (−). Contoh: penyepuhan logam dan pemurnian tembaga.</p>
+
+<svg viewBox="0 0 400 260" role="img" aria-label="Diagram elektrolisis lelehan NaCl">
+  <path d="M80 110V230H320V110"/>
+  <path d="M82 135H318" stroke-dasharray="6 4"/>
+  <rect x="120" y="85" width="20" height="120" fill="#777"/>
+  <rect x="260" y="85" width="20" height="120" fill="#777"/>
+  <path d="M130 85V40H185M215 40H270V85"/>
+  <path d="M185 20V60M215 28V52" stroke-width="4"/>
+  <text x="170" y="22">+</text><text x="230" y="22">−</text>
+  <text x="200" y="78">Baterai</text>
+  <text x="90" y="80">Anode (+)</text><text x="315" y="80">Katode (−)</text>
+  <text x="180" y="170">← Cl⁻</text><text x="222" y="195">Na⁺ →</text>
+  <text x="200" y="222">Lelehan NaCl</text>
+  <text x="110" y="252">Terbentuk gas Cl₂</text><text x="290" y="252">Terbentuk logam Na</text>
+</svg>
+
+<p>Anode: 2Cl⁻ → Cl₂ + 2e⁻<br>
+Katode: 2Na⁺ + 2e⁻ → 2Na<br>
+Total: 2NaCl → 2Na + Cl₂</p>
+<p><b>Hukum Faraday I:</b> w = (e × i × t) / 96.500<br>
+w = massa (gram), e = massa ekuivalen (Ar/valensi), i = arus (ampere), t = waktu (detik).</p>
+</section>
+
+<section>
+<h2>3. Perbandingan</h2>
+<div class="tabel"><table>
+<tr><th>Aspek</th><th>Sel Volta</th><th>Sel Elektrolisis</th></tr>
+<tr><td>Perubahan energi</td><td>Kimia → listrik</td><td>Listrik → kimia</td></tr>
+<tr><td>Reaksi</td><td>Spontan</td><td>Tidak spontan</td></tr>
+<tr><td>Anode (oksidasi)</td><td>Negatif (−)</td><td>Positif (+)</td></tr>
+<tr><td>Katode (reduksi)</td><td>Positif (+)</td><td>Negatif (−)</td></tr>
+</table></div>
+</section>
+
+<section>
+<h2>Kuis 5 Soal</h2>
+<form id="kuis">
+  <div id="soal"></div>
+  <button type="submit">Periksa jawaban</button>
+  <button type="reset">Ulangi kuis</button>
+</form>
+<p id="skor" class="ket" aria-live="polite"></p>
+</section>
+</main>
+
+<script>
+// j = indeks jawaban benar (mulai dari 0)
+const data = [
+ {t:"Perubahan energi pada sel volta adalah ...",o:["Listrik menjadi kimia","Kimia menjadi listrik","Panas menjadi listrik","Listrik menjadi gerak"],j:1,p:"Reaksi redoks spontan menghasilkan listrik."},
+ {t:"Pada sel elektrolisis, katode bermuatan ... dan mengalami ...",o:["Positif, oksidasi","Positif, reduksi","Negatif, reduksi","Negatif, oksidasi"],j:2,p:"Katode selalu reduksi, dan pada elektrolisis bermuatan negatif."},
+ {t:"Fungsi jembatan garam adalah ...",o:["Menjaga kenetralan muatan larutan","Mengalirkan elektron","Menjadi sumber arus","Mempercepat penguapan"],j:0,p:"Ion-ionnya bergerak untuk menyeimbangkan muatan. Elektron lewat kawat."},
+ {t:"Jika E° Zn = −0,76 V dan E° Cu = +0,34 V, maka E°sel adalah ...",o:["+0,42 V","−1,10 V","−0,42 V","+1,10 V"],j:3,p:"0,34 − (−0,76) = +1,10 V."},
+ {t:"Pada elektrolisis lelehan NaCl, zat yang terbentuk di anode adalah ...",o:["Logam Na","Gas Cl₂","Gas H₂","Gas O₂"],j:1,p:"Ion Cl⁻ teroksidasi menjadi Cl₂."}
+];
+
+const form = document.getElementById("kuis");
+const skor = document.getElementById("skor");
+
+document.getElementById("soal").innerHTML = data.map((s,i)=>
+  `<fieldset><legend>Soal ${i+1}</legend><p>${s.t}</p>` +
+  s.o.map((o,k)=>`<label><input type="radio" name="q${i}" value="${k}"> ${"ABCD"[k]}. ${o}</label>`).join("") +
+  `<div class="ket" id="k${i}"></div></fieldset>`
+).join("");
+
+form.addEventListener("submit", e => {
+  e.preventDefault();
+  const kosong = data.some((s,i)=>!form.querySelector(`input[name=q${i}]:checked`));
+  if (kosong) { skor.textContent = "Jawab semua soal dulu, ya."; return; }
+  let benar = 0;
+  data.forEach((s,i)=>{
+    const ok = Number(form.querySelector(`input[name=q${i}]:checked`).value) === s.j;
+    if (ok) benar++;
+    const k = document.getElementById("k"+i);
+    k.className = "ket " + (ok ? "benar" : "salah");
+    k.textContent = (ok ? "Benar. " : `Salah, jawabannya ${"ABCD"[s.j]}. `) + s.p;
+  });
+  skor.textContent = `Skor kamu: ${benar * 20} (${benar} dari 5 benar)`;
+});
+
+form.addEventListener("reset", () => {
+  skor.textContent = "";
+  data.forEach((s,i)=>document.getElementById("k"+i).textContent = "");
+});
+</script>
+</body>
+</html>
